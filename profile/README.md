@@ -15,6 +15,7 @@
 ## Start building
 
 - **Docs:** [docs.kre8.fun](https://docs.kre8.fun/)
+- **npm:** `@kre8fun/embed`, publishing soon
 - **npm organisation:** [@kre8fun](https://www.npmjs.com/org/kre8fun), packages publishing soon
 
 ---
